@@ -49,6 +49,7 @@ All tools listed here process images client-side using Canvas API, WebAssembly, 
 | [SammaPix EXIF](https://www.sammapix.com/tools/exif) | View and strip EXIF/GPS metadata. Batch processing. | [MIT](https://github.com/samma1997/sammapix) |
 | [ExifCleaner](https://exifcleaner.com/) | Desktop app for EXIF removal. Electron-based. | [MIT](https://github.com/szTheory/exifcleaner) |
 | [Scrambled Exif](https://gitlab.com/juanitobananas/scrambled-exif) | Android app for EXIF removal before sharing. | [GPL](https://gitlab.com/juanitobananas/scrambled-exif) |
+| [SnapShrink](https://snapshrink-tools.pages.dev) | 219 browser-only image tools: compress, convert, resize, crop (3:2, 4:5), pad without cropping, 300/600 DPI passport photos and print sheets, EXIF/GPS removal. Batch up to 60, ZIP download. | No |
 
 ## Batch Processing
 
