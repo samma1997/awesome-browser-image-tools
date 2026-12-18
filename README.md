@@ -23,6 +23,7 @@ All tools listed here process images client-side using Canvas API, WebAssembly, 
 | [Squoosh](https://squoosh.app/) | Google's image compression app. Single image, multiple codec options. | [Apache 2.0](https://github.com/GoogleChromeLabs/squoosh) |
 | [Compressor.io](https://compressor.io/) | Lossy and lossless compression. Single image at a time. | No |
 | [Browser Image Compression](https://github.com/nicholasjperry/browser-image-compression) | JavaScript library for client-side compression. | [MIT](https://github.com/nicholasjperry/browser-image-compression) |
+| [Qiayan Compress Image to Target Size](https://tools.qiayanai.com/tools/compress-image-to-size/) | Compress JPG/PNG/WebP to a target file size in KB, entirely in the browser. | No |
 
 ## Format Conversion
 
