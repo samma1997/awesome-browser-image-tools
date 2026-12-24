@@ -49,6 +49,7 @@ All tools listed here process images client-side using Canvas API, WebAssembly, 
 | [SammaPix EXIF](https://www.sammapix.com/tools/exif) | View and strip EXIF/GPS metadata. Batch processing. | [MIT](https://github.com/samma1997/sammapix) |
 | [ExifCleaner](https://exifcleaner.com/) | Desktop app for EXIF removal. Electron-based. | [MIT](https://github.com/szTheory/exifcleaner) |
 | [Scrambled Exif](https://gitlab.com/juanitobananas/scrambled-exif) | Android app for EXIF removal before sharing. | [GPL](https://gitlab.com/juanitobananas/scrambled-exif) |
+| [BeTURBO Photo Metadata Cleaner](https://beturbo.fans/exif/) | Shows GPS, camera and date metadata in JPEG, PNG or WebP photos and strips it; optional subtle watermark. | No |
 
 ## Batch Processing
 
