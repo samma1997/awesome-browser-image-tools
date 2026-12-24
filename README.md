@@ -22,6 +22,7 @@ All tools listed here process images client-side using Canvas API, WebAssembly, 
 | [SammaPix Compress](https://www.sammapix.com/tools/compress) | Batch JPEG/PNG/WebP compression with quality slider. Up to 20 images at once. | [MIT](https://github.com/samma1997/sammapix) |
 | [Squoosh](https://squoosh.app/) | Google's image compression app. Single image, multiple codec options. | [Apache 2.0](https://github.com/GoogleChromeLabs/squoosh) |
 | [Compressor.io](https://compressor.io/) | Lossy and lossless compression. Single image at a time. | No |
+| [Fancy Img](https://fancyimg.com/tools/compress-to-size/) | Local-first browser image compression with target-size workflows; images stay on-device. | No |
 | [Browser Image Compression](https://github.com/nicholasjperry/browser-image-compression) | JavaScript library for client-side compression. | [MIT](https://github.com/nicholasjperry/browser-image-compression) |
 
 ## Format Conversion
