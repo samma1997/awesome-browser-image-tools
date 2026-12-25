@@ -32,6 +32,7 @@ All tools listed here process images client-side using Canvas API, WebAssembly, 
 | [SammaPix HEIC](https://www.sammapix.com/tools/heic) | HEIC → JPG/PNG/WebP. iPhone photo conversion. | [MIT](https://github.com/samma1997/sammapix) |
 | [CloudConvert](https://cloudconvert.com/) | 200+ format combinations. Some processing server-side. | No |
 | [Convertio](https://convertio.co/) | Wide format support. Server-side processing. | No |
+| [Fileflip](https://usefileflip.com/) | HEIC, PNG, JPG and WebP conversion with batch resizing, numbered filenames and ZIP export. | No |
 
 ## AI-Powered Tools
 
